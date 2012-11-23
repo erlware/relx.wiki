@@ -93,7 +93,8 @@ adding the following::
     {add_providers, [my_rpm_assembler,
                      my_deb_assembler]}.
 
-### Example Configuration
+Example Configuration
+---------------------
 
 ```Erlang
 %% -*- mode: Erlang; fill-column: 80; comment-column: 75; -*-
