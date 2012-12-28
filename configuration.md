@@ -45,12 +45,19 @@ of hard versions.
      {erts, vsn},
       app goals}
 
+Overlays
+--------
+
+These are documented on the [[Overlays]] wiki page. Go there for more
+information.
+
 Advanced Options
 ----------------
 
 The following are options that you would probably not need to use very
 often. They exist for doing unusual things with the system or adding
 plugin style functionality.
+
 
 ### Providers
 
