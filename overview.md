@@ -1,7 +1,7 @@
 Overview
 ========
 
-Relcool is a tool that, given a specification, assembles
+Relx is a tool that, given a specification, assembles
 releases. That is it makes an assessment of all of the Erlang/OTP Apps
 available to it and the constraints that you supply as part of your
 configuration and resolves a complete set of OTP Applications and
@@ -35,7 +35,7 @@ Lets say that you have the following OTP Applications
        app3
     app7-2.0
 
-This is the world of OTP Apps your Relcool knows about (basically OTP
+This is the world of OTP Apps your Relx knows about (basically OTP
 Apps in the Library Directories you have specified). You have set a
 config that looks like the following:
 
@@ -44,7 +44,7 @@ config that looks like the following:
          {app2, "2.0", '>'},
          app3]}
 
-When the Relcool process has run you will end up with a complete
+When the Relx process has run you will end up with a complete
 release as follows
 
     {release, {awesome_supercool, "1.0"},
@@ -55,5 +55,5 @@ release as follows
        {app7, "2.0"}]}
 
 As you can see that is a fully realied view of your direct and
-transative dependencies based on the world that Relcool knows about
+transative dependencies based on the world that Relx knows about
 and the constraints that you specified in your configuration.
