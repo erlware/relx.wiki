@@ -44,8 +44,8 @@ Available Variables
 * *release_version* : the currently executing version
 * *rel_vsn* : Same as `release_version`. Exists for backwards compatibility
 * *release_applications* : A list of applications included in the release
-* *release.<AppName>.version : The version of `<AppName>`
-* *release.<AppName>.dir : The on system directory of `<AppName>`
-* *release.<AppName>.active_dependencies : The list of active application dependencies for `<AppName>`
-* *release.<AppName>.library_dependencies : The list of library application dependencies for `<AppName>`
-* *release.<AppName>.link : Indicates if this application should be linked in or not
+* *release.[AppName].version : The version of `<AppName>`
+* *release.[AppName].dir : The on system directory of `<AppName>`
+* *release.[AppName].active_dependencies : The list of active application dependencies for `<AppName>`
+* *release.[AppName].library_dependencies : The list of library application dependencies for `<AppName>`
+* *release.[AppName].link : Indicates if this application should be linked in or not
