@@ -1,7 +1,7 @@
 Overlays
 ========
 
-Overlays as defined in Reltool are directly supported in Relx. So you
+Overlays as defined in Rebar are directly supported in Relx. So you
 can take your Overlay configuration and move it to your
 `relx.config` and it should just work. For example, you could take
 the following:
