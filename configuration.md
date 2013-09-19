@@ -152,8 +152,7 @@ Example Configuration
 %% You can specify these on the command line with `-l`.
 {lib_dirs, ["../erlang_app"]}.
 
-%%You
-%% can also specify these paths on the command line with `-p`. Be aware that
+%% You can also specify these paths on the command line with `-p`. Be aware that
 %% relx plays well with rebar so if you have a deps directory in the current
 %% directory it will be automatically added.
 {paths, ["/opt/erlang_apps"]}.
