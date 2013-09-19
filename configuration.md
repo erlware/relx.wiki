@@ -7,6 +7,17 @@ that can appear, each affects the running of the release building
 process in specific ways. Note that these must be complete Erlang
 terms terminated by a `.`.
 
+App Dirs
+--------
+
+App directories specify where `relx` will search for OTP applications to resolve dependencies.
+
+The app directory configuration element looks as follows:
+
+```
+{lib_dirs, [<path1>, <path2>, ...]}.
+```
+
 Paths
 -----
 
@@ -15,7 +26,7 @@ files) to the system. These are not used for dependency resolution,
 they are only used as code paths. The main use for this is simply to
 provide a non-resolvable path for additional providers.
 
-the path confuration element looks as follows::
+The path configuration element looks as follows:
 
     {paths, [<list of directory paths>]}.
 
@@ -137,7 +148,11 @@ Example Configuration
 %% our default release. the one we build in the common case to be sexper 0.0.2.
 
 %% You can tell relx about additional directories that you want searched for
-%% otp apps during the discovery process. You do that in the 'paths' config. You
+%% otp apps during the discovery process. You do that in the 'lib_dirs' config. 
+%% You can specify these on the command line with `-l`.
+{lib_dirs, ["../erlang_app"]}.
+
+%%You
 %% can also specify these paths on the command line with `-p`. Be aware that
 %% relx plays well with rebar so if you have a deps directory in the current
 %% directory it will be automatically added.
