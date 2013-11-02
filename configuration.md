@@ -15,7 +15,7 @@ App directories specify where `relx` will search for OTP applications to resolve
 The app directory configuration element looks as follows:
 
 ```
-{lib_dirs, [<path1>, <path2>, ...]}.
+{lib_dirs, [<list of directory paths>]}.
 ```
 
 Paths
@@ -31,7 +31,7 @@ The path configuration element looks as follows:
     {paths, [<list of directory paths>]}.
 
 So if we wanted to add `/usr/local/lib` and `/opt/lib` to the code
-paths for the system we could add the following::
+paths for the system we could add the following:
 
     {paths, ["/usr/local/lib", "/opt/lib"]}.
 
@@ -64,7 +64,7 @@ Start Script
 Relx generates a start script by default that should work for your
 release. However, there may be times when you want to provide a custom
 start script. In those situations you may disable automatic start
-script creation by adding the following to your `relx.config`.
+script creation by adding the following to your `relx.config`:
 
     {generate_start_script, false}.
 
@@ -92,13 +92,13 @@ providers for more information.
 
 The `providers` element provides a completely new list of providers,
 replacing any providers that may already exist. The provider element
-is as follows::
+is as follows:
 
-     {providers, <list of module names>}.
+     {providers, [<list of module names>]}.
 
 Lets say I have three providers; `my_custom_assembler`,
 `my_rpm_assembler` and `my_deb_assembler`. I could make these the
-complete list of providers by doing the following in my config::
+complete list of providers by doing the following in my config:
 
     {providers, [my_custom_assembler,
                  my_rpm_assembler,
@@ -112,14 +112,14 @@ order specified.
 `add_providers` is very similar to `providers` with the exception that
 the listed providers are added to the end of the current list of
 providers rather then replacing the list all together. Add providres
-looks as follows::
+looks as follows:
 
 
-     {add_providers, <list of module names>}.
+     {add_providers, [<list of module names>]}.
 
 Lets take our previous example but only add `my_rpm_assembler` and
 `my_deb_assembler` to the existing list of providers. We do this by
-adding the following::
+adding the following:
 
     {add_providers, [my_rpm_assembler,
                      my_deb_assembler]}.
