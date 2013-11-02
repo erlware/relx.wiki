@@ -5,7 +5,7 @@ Relx is a tool that, given a specification, assembles
 releases. That is it makes an assessment of all of the Erlang/OTP Apps
 available to it and the constraints that you supply as part of your
 configuration and resolves a complete set of OTP Applications and
-thier versions for use in the release. This may be a bit hard to
+their versions for use in the release. This may be a bit hard to
 understand if you are not familiar with the way version resolutions
 work in package management systems. So lets look at an example.
 
