@@ -55,5 +55,5 @@ release as follows
        {app7, "2.0"}]}
 
 As you can see that is a fully realied view of your direct and
-transative dependencies based on the world that Relx knows about
+transitive dependencies based on the world that Relx knows about
 and the constraints that you specified in your configuration.
