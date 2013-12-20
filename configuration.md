@@ -42,7 +42,7 @@ Releases
 
 Release configuration is the bread and butter, the blood and bones of
 the Relx system. It provides the framework for realizing
-dependencies in the system. The release element basically minics the
+dependencies in the system. The release element basically mimics the
 standard _Erlang/OTP Release Metadata file format:
 http://www.erlang.org/doc/man/rel.html. There are two main
 differences. The first is that you don't have to specify a complete
