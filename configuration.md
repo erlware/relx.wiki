@@ -82,6 +82,13 @@ The following are options that you would probably not need to use very
 often. They exist for doing unusual things with the system or adding
 plugin style functionality.
 
+### Alternate Erts
+
+Generally you will want the binary erts that you compiled with.  If this is not the case (you are using a cross compiled erlang) then you can point to an alternate erlang build:
+
+     {include_erts, "/path/to/alternate/erlang"}.
+
+
 
 ### Providers
 
@@ -166,6 +173,9 @@ Example Configuration
 %% relx will include erts by default. However, if you don't want to include
 %% erts you can add the `include_erts` tuple to the config and tell relx not
 %% to include it.
+%% You can also override the default location erts will be included from by giving
+%% a path to an alternate erlang build.
+%% {include_erts, "/path/to/alternate/erlang"}.
 {include_erts, false}.
 
 %% relx will include src files of your applications, if present, by default.
