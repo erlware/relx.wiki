@@ -54,6 +54,6 @@ release as follows
        {app6, "1.0"},
        {app7, "2.0"}]}
 
-As you can see that is a fully realied view of your direct and
+As you can see that is a fully realized view of your direct and
 transitive dependencies based on the world that Relx knows about
 and the constraints that you specified in your configuration.
