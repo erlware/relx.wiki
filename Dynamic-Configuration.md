@@ -17,6 +17,7 @@ must be data in the same format as the original non-script file. For example, if
 `relx.config.script` that script must return relx configuration data.
 
 Simple Example
+-----
 
 If you are using overlay vars you might have several vars.config files, for example one for dev
 and another for production.
