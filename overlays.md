@@ -20,6 +20,9 @@ with the full power of a Django templating system (see
 [erlydtl](http://code.google.com/p/erlydtl/)). You can look at the
 documentation there for the full syntax supported. The variables
 supported are listed below.
+Relx also allows you to include other overlay files from an overlay
+file, the syntax is the same as used in Erlang (see
+[config](http://www.erlang.org/doc/man/config.html)).
 
 Available Variables
 -------------------
