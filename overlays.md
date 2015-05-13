@@ -16,8 +16,7 @@ the following:
 and move it directly from your `reltool.config` to your
 `relx.config` and it would work in exactly the same way. In Relx
 you have more options though. Relx exposes more variables along
-with the full power of a Django templating system (see
-[erlydtl](http://code.google.com/p/erlydtl/)). You can look at the
+with mustache (https://github.com/soranoba/mustache). You can look at the
 documentation there for the full syntax supported. The variables
 supported are listed below.
 Relx also allows you to include other overlay files from an overlay
