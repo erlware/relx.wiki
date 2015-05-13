@@ -30,10 +30,8 @@ Available Variables
 * *output_dir* : The current output directory for the built release
 * *target_dir* : The same as `output_dir`, exists for backwards compatibility
 * *overridden* : The current list of overridden apps (a list of app names)
-* *goals* : The list of user specified goals in the system
 * *lib_dirs* : The list of library directories, both user specified and derived
 * *config_file* : The list of config file used in the system
-* *providers* : The list of provider names used for this run of relx
 * *sys_config* : The location of the sys config file
 * *root_dir* : The root dir of the current project
 * *default_release_name* : The current default release name for the relx run
@@ -44,4 +42,3 @@ Available Variables
 * *release_name* : The currently executing release
 * *release_version* : the currently executing version
 * *rel_vsn* : Same as `release_version`. Exists for backwards compatibility
-* *release_applications* : A list of applications included in the release
