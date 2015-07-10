@@ -58,6 +58,23 @@ of hard versions.
 
 See the [[Overview]] for goal syntax.
 
+### A Note on {relname, vsn}
+
+In the {relname, vsn} tuple, vsn can be a couple of things:
+
+#### A String
+Any string you want. Please be good and use something versiony. [SemVer](http://semver.org) maybe?
+
+#### 'semver'
+This will base the version number off of the most recent git tag that starts with "v"
+
+#### {semver, Prefix}
+Available as of relx 3.3.1.
+
+If you want the 'semver' function, but don't prefix your tags with "v", you can specify a string in the second element of this tuple. This value can be set to `""` if you just use straight version numbers as your tags.
+
+`{semver, "v"}` is the same as `semver`. 
+
 Start Script
 ------------
 
