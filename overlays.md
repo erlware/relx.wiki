@@ -38,7 +38,7 @@ Available Variables
 * *default_release_version* : The current default release version for the relx run
 * *default_release* : The current default release for the relx run
 * *release_erts_version* :  The version of the Erlang Runtime System in use
-* *erts_vsn* : The same as `release_erts_vsn` (for backwards compatibility)
+* *erts_vsn* : The same as `release_erts_version` (for backwards compatibility)
 * *release_name* : The currently executing release
 * *release_version* : the currently executing version
 * *rel_vsn* : Same as `release_version`. Exists for backwards compatibility
