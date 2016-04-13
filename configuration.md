@@ -111,7 +111,7 @@ Generally you will want the binary erts that you compiled with.  If this is not 
 In certain cases, you may want to force load certain dependent applications prior to the main bundled apps. These situations arise where they are included as dependencies and available in ebin but not part of the application list in .app file. You can force load the dependent apps by modifying the release element as follows:
 
     {release, {relname, vsn},
-      [{dep_app1, load}, ..., app}
+      [{dep_app1, load}, ..., app]}
 
 
 ### Providers
