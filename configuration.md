@@ -244,3 +244,5 @@ Example Configuration
 %% provider behaviour. This probably shouldn't be needed very often.
 {add_providers, [my_custom_functionality]}.
 ```
+
+Next: [[Overlays]]
