@@ -42,3 +42,5 @@ Available Variables
 * *release_name* : The currently executing release
 * *release_version* : the currently executing version
 * *rel_vsn* : Same as `release_version`. Exists for backwards compatibility
+
+Next: [[Dynamic Configuration]]
