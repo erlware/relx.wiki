@@ -13,7 +13,7 @@ the following:
                 {template, "files/app.config", "etc/app.config"},
                 {template, "files/vm.args", "etc/vm.args"}]}.
 
-and move it directly from your `reltool.config` to your
+and move it directly from your `rebar.config` to your
 `relx.config` and it would work in exactly the same way, except wildcards are not currently supports, but a path to a directory will copy all the content. In Relx
 you have more options though. Relx exposes more variables along
 with mustache (https://github.com/soranoba/mustache). You can look at the
