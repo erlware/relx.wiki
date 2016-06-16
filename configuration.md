@@ -1,7 +1,7 @@
 Configuration
 =============
 
-Configuration of reltool is done via Erlang key-value elements in the
+Configuration of `relx` is done via Erlang key-value elements in the
 `relx.config` file(s). There are various configuration elements
 that can appear, each affects the running of the release building
 process in specific ways. Note that these must be complete Erlang
