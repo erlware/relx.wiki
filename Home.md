@@ -10,3 +10,4 @@ of OTP Applications and their versions for use in the release.
 1. [[Overview]]
 2. [[Configuration]]
 3. [[Overlays]]
+4. [[Release Upgrades]]
