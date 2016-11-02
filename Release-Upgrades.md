@@ -3,7 +3,7 @@ Applying a release upgrade
 
 After generating a tarball containing a `relup` file that describes the upgrade from version to another we must apply it to a running system, this section describes how you go about doing that.
 
-# Step 1: deploying the tarball
+## Step 1: deploying the tarball
 
 We assume that you are in possession of a tarball containing a valid `relup`, the typical filename of this tarball will be `<release_name>-<version>.tar.gz`, you will need to place it somewhere it can be picked up and applied to your running system, `relx` looks in 3 different places:
 
@@ -11,7 +11,7 @@ We assume that you are in possession of a tarball containing a valid `relup`, th
 * releases/<version>/<release_name>-<version>.tar.gz
 * releases/<version>/<release_name>.tar.gz
 
-# Step 2: performing the release upgrade
+## Step 2: performing the release upgrade
 
 Now that the `relup` tarball is put in place we can move forward with the actual upgrade, first thing is checking the current versions:
 
@@ -30,7 +30,7 @@ The upgrade/downgrade/install commands take optional arguments:
 
    --no-permanent    After performing the upgrade/downgrade the installed release will not be marked as permanent (by default it is), this means that if you restart the node the previous version will run instead
 
-# Step 3: cleaning up
+## Step 3: cleaning up
 
 After the upgrade/downgrade is completed and you are satisfied with the result you can proceed with the uninstall of the old version, first you should check the status of the versions installed
 
