@@ -85,6 +85,49 @@ script creation by adding the following to your `relx.config`:
 
     {generate_start_script, false}.
 
+### Extended start script
+
+To enable the generation of the extended start script you can the
+following to your `relx.config`:
+
+    {extended_start_script, true}.
+
+This extended start script contains more commands and functionality.
+
+### Start script hooks
+
+You can specify a list of hooks to be invoked at various phases of the
+start script, they are `pre/post start/stop`, there are some builtin scripts
+already but you can define your own, the builtin scripts are:
+
+   * pid, {pid, PidFileLocation} - write the Erlang VM pid file to 
+a file of your choosing or, by default, /var/run/\<release_name\>.pid
+   * wait_for_vm_start - waits until the Erlang VM is fully started (ie.
+responding to pings)
+   * {wait_for_process, Name} - waits until a process named `Name` registers
+itself
+   * {custom, Script} - invokes the provided script
+
+The `extended_start_script_hooks` element is available for this purpose, an
+example configuration using all the scripts would be:
+
+                  {extended_start_script_hooks, [
+                        {pre_start, [
+                          {custom, "hooks/pre_start"}
+                        ]},
+                        {post_start, [
+                          wait_for_vm_start,
+                          {pid, "/tmp/rel.pid"},
+                          {wait_for_process, proc_p1},
+                          {custom, "hooks/post_start"}
+                        ]},
+                        {pre_stop, [
+                          {custom, "hooks/pre_stop"}
+                        ]},
+                        {post_stop, [
+                          {custom, "hooks/post_stop"}
+                        ]}
+                    ]},
 
 Overlays
 --------
