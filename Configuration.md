@@ -127,7 +127,7 @@ example configuration using all the scripts would be:
                         {post_stop, [
                           {custom, "hooks/post_stop"}
                         ]}
-                    ]},
+                    ]}
 
 Overlays
 --------
@@ -231,7 +231,6 @@ Example Configuration
 %% directory it will be automatically added.
 {paths, ["/opt/erlang_apps"]}.
 
-
 %% If you have a sys.config file you need to tell relx where it is. If you do
 %% that relx will include the sys.config in the appropriate place
 %% automatically.
@@ -286,6 +285,26 @@ Example Configuration
 %% can do this via a 'provider'. A provider is an implementation of the relx
 %% provider behaviour. This probably shouldn't be needed very often.
 {add_providers, [my_custom_functionality]}.
+
+% Generate an extended start script with some hooks
+{extended_start_script, true}.
+{extended_start_script_hooks, [
+  {pre_start, [
+    {custom, "hooks/pre_start"}
+  ]},
+  {post_start, [
+    wait_for_vm_start,
+    {pid, "/tmp/rel.pid"},
+    {wait_for_process, proc_p1},
+    {custom, "hooks/post_start"}
+  ]},
+  {pre_stop, [
+    {custom, "hooks/pre_stop"}
+  ]},
+  {post_stop, [
+    {custom, "hooks/post_stop"}
+  ]}
+]}.
 ```
 
 Next: [[Overlays]]
