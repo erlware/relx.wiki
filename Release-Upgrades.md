@@ -7,7 +7,7 @@ After generating a tarball containing a `relup` file that describes the upgrade 
 
 We assume that you are in possession of a tarball containing a valid `relup`, the typical filename of this tarball will be `<release_name>-<version>.tar.gz`, you will need to place it somewhere it can be picked up and applied to your running system, `relx` looks in 3 different places:
 
-* releases/<release_name>-<version>.tar.gz
+* releases/\<release_name\>-<version>.tar.gz
 * releases/<version>/<release_name>-<version>.tar.gz
 * releases/<version>/<release_name>.tar.gz
 
