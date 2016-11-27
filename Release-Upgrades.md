@@ -15,12 +15,12 @@ We assume that you are in possession of a tarball containing a valid `relup`, th
 
 Now that the `relup` tarball is put in place we can move forward with the actual upgrade, first thing is checking the current versions:
 
-    bin/\<release_name\> versions
+    bin/<release_name> versions
 
 Now apply the actual upgrade, you have the choice of unpacking it first and then upgrading/downgrading:
 
-    bin/\<release_name\> unpack <version>
-    bin/\<release_name\> upgrade/downgrade \<version\>
+    bin/<release_name> unpack <version>
+    bin/<release_name> upgrade/downgrade <version>
 
  or upgrading directly (which unpacks and upgrades):
 
