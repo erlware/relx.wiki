@@ -23,6 +23,47 @@ Relx also allows you to include other overlay files from an overlay
 file, the syntax is the same as used in Erlang (see
 [config](http://www.erlang.org/doc/man/config.html)).
 
+Splitting configurations
+------------------------
+It is possible to split overlay files to deal with more complex situations. To explain this lets look at the a simplified example:
+
+We build our application and want to distinguish between production and developing builds by having the overlay variable `build` spell out either `"prod"` or `"dev"` so the app.config file could include it in it's configuration and we can either enable or disable features.
+
+For this we build three overlay files:
+
+* a `dev.config` - that is dev branch specific
+* a `prod.config` - that is prod branch specific
+* a `base.config` - that is not branch specific
+
+
+For dev builds we will use `dev.config` as `overlay_vars` and for prod we will be using `prod.config`.
+
+base.config
+===========
+```erlang
+{data_dir, "/data/yolo_app"}.
+{version, "1.0.0"}.
+{run_user, "root"}.
+```
+
+dev.config
+==========
+```erlang
+%% Include the base config
+"./base.config".
+%% The build we have
+{build, "dev"}.
+```
+
+prod.config
+==========
+```erlang
+%% Include the base config
+"./base.config".
+%% The build we have
+{build, "prod"}.
+```
+
 Available Variables
 -------------------
 
