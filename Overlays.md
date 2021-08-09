@@ -84,4 +84,12 @@ Available Variables
 * *release_version* : the currently executing version
 * *rel_vsn* : Same as `release_version`. Exists for backwards compatibility
 
+Example
+=======
+Your `sys.config` file include a `custom.config` file, required in your release.
+
+```erlang
+{overlay, [{copy, "config/custom.config", "releases/{{release_version}}/custom.config"}]}.
+```
+
 Next: [[Dynamic Configuration]]
