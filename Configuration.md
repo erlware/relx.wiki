@@ -248,11 +248,6 @@ Example Configuration
 %% If you don't want to include the src files, set `include_src` to false.
 {include_src, false}.
 
-%% When we have multiple releases relx needs to know which one to build. You
-%% can specify that on the command line with the `-n` and `-v` arguments to
-%% relx. However, it is often more convenient to do it in the config.
-{default_release, sexpr, "0.0.2"}.
-
 {release, {sexpr, "0.0.1"},
  [sexpr,
   %% There are two syntaxes for constraints.
